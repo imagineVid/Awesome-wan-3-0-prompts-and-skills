@@ -100,7 +100,7 @@ Comece com uma ação e uma ideia de câmara. Acrescente timing, áudio e restri
 |--------|-------|
 | Casos verificados | **7** |
 | Seleção editorial | **4** |
-| Gerado | **sexta-feira, 4 de dezembro de 2026 às 20:15:22 UTC** |
+| Gerado | **sábado, 5 de dezembro de 2026 às 05:52:38 UTC** |
 
 </div>
 
@@ -556,6 +556,6 @@ O texto editorial e o código produzidos pelo ImagineVid estão licenciados ao a
 **[Enviar um caso verificado](https://github.com/imagineVid/Awesome-wan-3-0-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Adicionar uma estrela à coleção](https://github.com/imagineVid/Awesome-wan-3-0-prompts-and-skills)**
 
-<sub>Gerado a partir de dados locais versionados em 2026-12-04T20:15:22.894Z</sub>
+<sub>Gerado a partir de dados locais versionados em 2026-12-05T05:52:38.275Z</sub>
 
 </div>
