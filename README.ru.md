@@ -100,7 +100,7 @@
 |--------|-------|
 | Проверенные примеры | **7** |
 | Редакционный выбор | **4** |
-| Сгенерировано | **четверг, 17 декабря 2026 г. в 20:15:52 UTC** |
+| Сгенерировано | **пятница, 18 декабря 2026 г. в 03:49:32 UTC** |
 
 </div>
 
@@ -556,6 +556,6 @@ Create a 30-second, 16:9 cinematic environment reveal. Start in a quiet interior
 **[Отправить проверенный пример](https://github.com/imagineVid/Awesome-wan-3-0-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Поставить звезду коллекции](https://github.com/imagineVid/Awesome-wan-3-0-prompts-and-skills)**
 
-<sub>Сгенерировано из версионируемых локальных данных 2026-12-17T20:15:52.525Z</sub>
+<sub>Сгенерировано из версионируемых локальных данных 2026-12-18T03:49:32.916Z</sub>
 
 </div>
