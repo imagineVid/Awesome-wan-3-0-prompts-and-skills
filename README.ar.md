@@ -100,7 +100,7 @@
 |--------|-------|
 | أمثلة موثّقة | **7** |
 | اختيار تحريري | **4** |
-| تاريخ التوليد | **الجمعة، 18 ديسمبر 2026 في 11:19:01 م UTC** |
+| تاريخ التوليد | **السبت، 19 ديسمبر 2026 في 3:45:01 ص UTC** |
 
 </div>
 
@@ -556,6 +556,6 @@ Create a 30-second, 16:9 cinematic environment reveal. Start in a quiet interior
 **[أرسل مثالًا موثّقًا](https://github.com/imagineVid/Awesome-wan-3-0-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[ضع نجمة للمجموعة](https://github.com/imagineVid/Awesome-wan-3-0-prompts-and-skills)**
 
-<sub>وُلّد من بيانات محلية مُدارة بالإصدارات في 2026-12-18T23:19:01.343Z</sub>
+<sub>وُلّد من بيانات محلية مُدارة بالإصدارات في 2026-12-19T03:45:01.773Z</sub>
 
 </div>
