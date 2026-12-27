@@ -100,7 +100,7 @@ Empieza con una acción y una idea de cámara. Añade restricciones de tiempo, a
 |--------|-------|
 | Casos verificados | **7** |
 | Selección editorial | **4** |
-| Generado | **domingo, 27 de diciembre de 2026, 15:01:26 UTC** |
+| Generado | **domingo, 27 de diciembre de 2026, 20:19:27 UTC** |
 
 </div>
 
@@ -556,6 +556,6 @@ El texto editorial y el código creados por ImagineVid están publicados bajo [C
 **[Envía un caso verificado](https://github.com/imagineVid/Awesome-wan-3-0-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Añade una estrella a la colección](https://github.com/imagineVid/Awesome-wan-3-0-prompts-and-skills)**
 
-<sub>Generado a partir de datos locales versionados el 2026-12-27T15:01:26.785Z</sub>
+<sub>Generado a partir de datos locales versionados el 2026-12-27T20:19:27.887Z</sub>
 
 </div>
