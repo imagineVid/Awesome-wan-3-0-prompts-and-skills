@@ -100,7 +100,7 @@ Inizia con un'azione e un'idea per la camera. Aggiungi timing, audio e vincoli d
 |--------|-------|
 | Casi verificati | **7** |
 | Selezione editoriale | **4** |
-| Generato | **venerdì 1 gennaio 2027 alle ore 12:07:39 UTC** |
+| Generato | **venerdì 1 gennaio 2027 alle ore 21:56:30 UTC** |
 
 </div>
 
@@ -556,6 +556,6 @@ I testi editoriali e il codice realizzati da ImagineVid sono distribuiti con lic
 **[Invia un caso verificato](https://github.com/imagineVid/Awesome-wan-3-0-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Metti una stella alla raccolta](https://github.com/imagineVid/Awesome-wan-3-0-prompts-and-skills)**
 
-<sub>Generato dai dati locali versionati il 2027-01-01T12:07:39.938Z</sub>
+<sub>Generato dai dati locali versionati il 2027-01-01T21:56:30.641Z</sub>
 
 </div>
